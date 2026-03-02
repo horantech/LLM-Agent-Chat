@@ -1,0 +1,27 @@
+{
+  "name": "llm-agent-assessment",
+  "version": "1.0.0",
+  "description": "LLM Agent chat with Weaviate RAG, LangGraph, and Chart.js tool",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/chat.js",
+    "start:dev": "tsx app/src/cli/chat.ts",
+    "chat": "tsx app/src/cli/chat.ts",
+    "seed": "tsx app/src/weaviate/seed.ts",
+    "weaviate:up": "docker compose up -d",
+    "weaviate:down": "docker compose down"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "@langchain/core": "^0.3.23",
+    "@langchain/google-genai": "^0.1.6",
+    "@langchain/langgraph": "^0.2.45",
+    "weaviate-client": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
